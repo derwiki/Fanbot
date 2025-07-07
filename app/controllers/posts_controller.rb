@@ -23,6 +23,23 @@ class PostsController < ApplicationController
     end
   end
   
+  def summarize
+    @post = Post.find(params[:id])
+    @comments = @post.comments.includes(:agent)
+    
+    if @comments.any?
+      summary_service = CommentSummaryService.new
+      @summary = summary_service.summarize(@post, @comments)
+      
+      respond_to do |format|
+        format.html { redirect_to @post, notice: @summary }
+        format.json { render json: { summary: @summary } }
+      end
+    else
+      redirect_to @post, alert: "No comments to summarize yet."
+    end
+  end
+  
   private
   
   def set_post
