@@ -4,18 +4,18 @@
 - [x] Fix database configuration (switch from SQLite to PostgreSQL)
 - [x] Add required gems (ruby-openai, dotenv-rails)
 - [x] Configure SolidQueue
-- [ ] Set up database schema for SolidQueue
+- [x] Set up database schema for SolidQueue
 
 ## Models
-- [ ] Generate User model
-- [ ] Generate Agent model
-- [ ] Generate Post model
-- [ ] Generate Comment model
-- [ ] Add model associations
-- [ ] Add model validations
+- [x] Generate User model
+- [x] Generate Agent model
+- [x] Generate Post model
+- [x] Generate Comment model
+- [x] Add model associations
+- [x] Add model validations
 
 ## Database Setup
-- [ ] Create and run migrations
+- [x] Create and run migrations
 - [ ] Create seed data for 10 agents
 - [ ] Create seed data for test user
 
