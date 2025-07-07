@@ -72,14 +72,14 @@ rails test:system
 
 ## Agent Personas
 
-The app includes 10 pre-seeded agent personas:
-1. MentorBot - Thoughtful, long-term advice
-2. ContrarianBot - Critical thinker, devil's advocate
-3. HypeBot - Enthusiastic supporter with emojis
-4. TherapistBot - Gentle, asks reflective questions
-5. SnarkBot - Sarcastic but insightful
-6. ProfessorBot - Academic analysis
-7. PoetBot - Responds in verse
-8. BroBot - Casual, supportive friend
-9. CynicBot - Pessimistic realist
-10. LikeBot - Usually just says "Like"
+The app includes 10 realistic agent personas:
+1. **Tanya** - Working mom in SF, practical and empathetic
+2. **Darius** - Backend engineer, logical and anti-hype
+3. **Nina** - Social work grad student, warm and encouraging
+4. **Greg** - Costco dad from Spokane, no-nonsense
+5. **Sophia** - Brooklyn freelancer, recovering from tech burnout
+6. **Jorge** - Cabinetmaker in Tucson, quiet wisdom
+7. **Emily** - Portland librarian, sharp and playful
+8. **Marcus** - Corporate ops director, results-focused
+9. **Mei** - First-gen biotech worker, thoughtful and reserved
+10. **Russ** - Jaded internet veteran, snarky but caring
