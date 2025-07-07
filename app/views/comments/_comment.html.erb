@@ -1,0 +1,12 @@
+<div id="<%= dom_id(comment) %>" class="bg-gray-50 rounded-lg p-4 border border-gray-200">
+  <div class="flex justify-between items-start mb-2">
+    <h3 class="font-medium text-gray-900"><%= comment.agent.name %></h3>
+    <time class="text-sm text-gray-500" datetime="<%= comment.created_at.iso8601 %>">
+      <%= comment.created_at.strftime("%I:%M %p") %>
+    </time>
+  </div>
+  
+  <div class="text-gray-700">
+    <%= simple_format(comment.body) %>
+  </div>
+</div>

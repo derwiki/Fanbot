@@ -1,2 +1,31 @@
-<h1>Posts#show</h1>
-<p>Find me in app/views/posts/show.html.erb</p>
+<%= turbo_stream_from @post %>
+
+<div class="container mx-auto px-4 py-8 max-w-4xl">
+  <div class="mb-8">
+    <%= link_to "← Back to entries", posts_path, class: "text-blue-500 hover:underline" %>
+  </div>
+  
+  <article class="bg-white shadow rounded-lg p-8 mb-8">
+    <div class="text-sm text-gray-500 mb-4">
+      By <%= @post.user.name %> • <%= @post.created_at.strftime("%B %d, %Y at %I:%M %p") %>
+    </div>
+    
+    <div class="prose max-w-none">
+      <%= simple_format(@post.body) %>
+    </div>
+  </article>
+  
+  <section>
+    <h2 class="text-2xl font-bold mb-6">Agent Comments</h2>
+    
+    <div id="comments" class="space-y-4">
+      <%= render @comments %>
+    </div>
+    
+    <% if @comments.empty? %>
+      <div id="loading-message" class="text-center py-8 text-gray-500">
+        <p>Agents are thinking... Comments will appear here automatically.</p>
+      </div>
+    <% end %>
+  </section>
+</div>

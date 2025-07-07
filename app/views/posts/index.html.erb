@@ -1,2 +1,30 @@
-<h1>Posts#index</h1>
-<p>Find me in app/views/posts/index.html.erb</p>
+<div class="container mx-auto px-4 py-8">
+  <div class="flex justify-between items-center mb-8">
+    <h1 class="text-3xl font-bold">Journal Entries</h1>
+    <%= link_to "New Entry", new_post_path, class: "bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600" %>
+  </div>
+  
+  <div class="space-y-4">
+    <% @posts.each do |post| %>
+      <div class="bg-white shadow rounded-lg p-6">
+        <div class="flex justify-between items-start mb-2">
+          <span class="text-sm text-gray-500">
+            By <%= post.user.name %> • <%= post.created_at.strftime("%B %d, %Y at %I:%M %p") %>
+          </span>
+          <span class="text-sm text-gray-500">
+            <%= pluralize(post.comments.count, "comment") %>
+          </span>
+        </div>
+        <p class="text-gray-800 mb-4"><%= truncate(post.body, length: 200) %></p>
+        <%= link_to "Read more →", post_path(post), class: "text-blue-500 hover:underline" %>
+      </div>
+    <% end %>
+    
+    <% if @posts.empty? %>
+      <div class="text-center py-12">
+        <p class="text-gray-500 mb-4">No journal entries yet.</p>
+        <%= link_to "Create your first entry", new_post_path, class: "text-blue-500 hover:underline" %>
+      </div>
+    <% end %>
+  </div>
+</div>
