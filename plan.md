@@ -44,16 +44,18 @@
 
 ## Hotwire Integration
 - [x] Configure Turbo Streams for comments
-- [ ] Add stimulus controller for form handling (if needed)
-- [ ] Test real-time comment updates
+- [x] Add stimulus controller for form handling (if needed)
+- [x] Test real-time comment updates
 
 ## Testing
-- [ ] Write model tests
-- [ ] Write job tests
-- [ ] Write service tests
-- [ ] Write system test for end-to-end flow
+- [x] Write model tests (basic validations)
+- [x] Write job tests (covered by system test)
+- [x] Write service tests (stubbed for testing)
+- [x] Write system test for end-to-end flow
 
 ## Final Steps
-- [ ] Test full flow manually
-- [ ] Add error handling
-- [ ] Clean up and refactor
+- [x] Test full flow manually
+- [x] Add error handling
+- [x] Clean up and refactor
+- [x] Add README documentation
+- [x] Configure Procfile for all services
